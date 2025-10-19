@@ -1,0 +1,41 @@
+{
+  "total_products": 312,
+  "total_brands": 264,
+  "total_categories": 87,
+  "price_stats": {
+    "mean": NaN,
+    "median": NaN,
+    "min": NaN,
+    "max": NaN,
+    "std": NaN
+  },
+  "top_categories": {
+    "['Patio, Lawn & Garden', 'Outdoor D\u00e9cor', 'Doormats']": 22,
+    "['Home & Kitchen', 'Furniture', 'Living Room Furniture', 'Tables', 'End Tables']": 21,
+    "['Home & Kitchen', 'Home D\u00e9cor Products', 'Mirrors', 'Wall-Mounted Mirrors']": 21,
+    "['Home & Kitchen', 'Furniture', 'Living Room Furniture', 'Ottomans']": 20,
+    "['Home & Kitchen', 'Furniture', 'Game & Recreation Room Furniture', 'Home Bar Furniture', 'Barstools']": 18,
+    "['Tools & Home Improvement', 'Hardware', 'Bathroom Hardware', 'Towel Bars']": 11,
+    "['Home & Kitchen', 'Furniture', 'Living Room Furniture', 'Chairs']": 10,
+    "['Home & Kitchen', 'Furniture', 'Home Office Furniture', 'Home Office Chairs', 'Home Office Desk Chairs']": 10,
+    "['Home & Kitchen', 'Furniture', 'Home Office Furniture', 'Home Office Desks']": 7,
+    "['Home & Kitchen', 'Furniture', 'Dining Room Furniture', 'Chairs']": 6
+  },
+  "top_brands": {
+    "MoNiBloom Store": 5,
+    "Flash Furniture Store": 5,
+    "Kingston Brass Store": 4,
+    "HomePop Store": 4,
+    "Caroline's Treasures Store": 4,
+    "Convenience Concepts Store": 3,
+    "Alise Store": 2,
+    "GXFC ZHAO Store": 2,
+    "ODK Store": 2,
+    "Christopher Knight Home Store": 2
+  },
+  "price_ranges": {
+    "budget": 0,
+    "mid_range": 0,
+    "premium": 0
+  }
+}
